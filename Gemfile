@@ -55,3 +55,8 @@ end
 gem "rspec-rails", "~> 7.1", :groups => [:development, :test]
 
 gem "rswag", "~> 2.17", :groups => [:development, :test]
+gem 'rswag-api'
+gem 'rswag-ui'
+group :development, :test do
+  gem 'rswag-specs'
+end
