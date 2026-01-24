@@ -60,3 +60,4 @@ gem 'rswag-ui'
 group :development, :test do
   gem 'rswag-specs'
 end
+gem "openapi_ruby_client"
