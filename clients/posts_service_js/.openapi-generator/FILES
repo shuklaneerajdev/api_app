@@ -1,0 +1,16 @@
+.babelrc
+.gitignore
+.openapi-generator-ignore
+.travis.yml
+README.md
+docs/PostsApi.md
+docs/PostsPostRequest.md
+git_push.sh
+mocha.opts
+package.json
+src/ApiClient.js
+src/api/PostsApi.js
+src/index.js
+src/model/PostsPostRequest.js
+test/api/PostsApi.spec.js
+test/model/PostsPostRequest.spec.js
