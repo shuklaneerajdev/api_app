@@ -10,7 +10,7 @@ Generator version: 7.19.0
 
 =end
 
-module OpenapiClient
+module PostsServiceClient
   class Configuration
     # Defines url scheme
     attr_accessor :scheme

@@ -1,4 +1,4 @@
-# OpenapiClient::PostsPostRequest
+# PostsServiceClient::PostsPostRequest
 
 ## Properties
 
@@ -10,9 +10,9 @@
 ## Example
 
 ```ruby
-require 'openapi_client'
+require 'posts_service_client'
 
-instance = OpenapiClient::PostsPostRequest.new(
+instance = PostsServiceClient::PostsPostRequest.new(
   title: null,
   content: null
 )

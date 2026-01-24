@@ -10,7 +10,7 @@ Generator version: 7.19.0
 
 =end
 
-module OpenapiClient
+module PostsServiceClient
   class ApiModelBase
     # Deserializes the data based on type
     # @param string type Data type
@@ -50,7 +50,7 @@ module OpenapiClient
         end
       else # model
         # models (e.g. Pet) or oneOf
-        klass = OpenapiClient.const_get(type)
+        klass = PostsServiceClient.const_get(type)
         klass.respond_to?(:openapi_any_of) || klass.respond_to?(:openapi_one_of) ? klass.build(value) : klass.build_from_hash(value)
       end
     end

@@ -11,22 +11,22 @@ Generator version: 7.19.0
 =end
 
 # Common files
-require 'openapi_client/api_client'
-require 'openapi_client/api_error'
-require 'openapi_client/api_model_base'
-require 'openapi_client/version'
-require 'openapi_client/configuration'
+require 'posts_service_client/api_client'
+require 'posts_service_client/api_error'
+require 'posts_service_client/api_model_base'
+require 'posts_service_client/version'
+require 'posts_service_client/configuration'
 
 # Models
-require 'openapi_client/models/posts_post_request'
+require 'posts_service_client/models/posts_post_request'
 
 # APIs
-require 'openapi_client/api/posts_api'
+require 'posts_service_client/api/posts_api'
 
-module OpenapiClient
+module PostsServiceClient
   class << self
     # Customize default settings for the SDK using block.
-    #   OpenapiClient.configure do |config|
+    #   PostsServiceClient.configure do |config|
     #     config.username = "xxx"
     #     config.password = "xxx"
     #   end

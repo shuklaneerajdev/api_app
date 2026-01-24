@@ -12,7 +12,7 @@ Generator version: 7.19.0
 
 require 'cgi'
 
-module OpenapiClient
+module PostsServiceClient
   class PostsApi
     attr_accessor :api_client
 

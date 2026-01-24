@@ -1,4 +1,4 @@
-# OpenapiClient::PostsApi
+# PostsServiceClient::PostsApi
 
 All URIs are relative to *http://localhost:3000*
 
@@ -17,17 +17,17 @@ Creates a post
 
 ```ruby
 require 'time'
-require 'openapi_client'
+require 'posts_service_client'
 
-api_instance = OpenapiClient::PostsApi.new
+api_instance = PostsServiceClient::PostsApi.new
 opts = {
-  posts_post_request: OpenapiClient::PostsPostRequest.new({title: 'title_example', content: 'content_example'}) # PostsPostRequest | 
+  posts_post_request: PostsServiceClient::PostsPostRequest.new({title: 'title_example', content: 'content_example'}) # PostsPostRequest | 
 }
 
 begin
   # Creates a post
   api_instance.posts_post(opts)
-rescue OpenapiClient::ApiError => e
+rescue PostsServiceClient::ApiError => e
   puts "Error when calling PostsApi->posts_post: #{e}"
 end
 ```
@@ -45,7 +45,7 @@ begin
   p status_code # => 2xx
   p headers # => { ... }
   p data # => nil
-rescue OpenapiClient::ApiError => e
+rescue PostsServiceClient::ApiError => e
   puts "Error when calling PostsApi->posts_post_with_http_info: #{e}"
 end
 ```

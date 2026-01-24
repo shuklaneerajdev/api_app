@@ -10,6 +10,6 @@ Generator version: 7.19.0
 
 =end
 
-module OpenapiClient
+module PostsServiceClient
   VERSION = '1.0.0'
 end

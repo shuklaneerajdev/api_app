@@ -18,7 +18,7 @@ require 'time'
 require 'typhoeus'
 
 
-module OpenapiClient
+module PostsServiceClient
   class ApiClient
     # The Configuration object holding settings to be used in the API client.
     attr_accessor :config
@@ -278,7 +278,7 @@ module OpenapiClient
         end
       else
         # models (e.g. Pet) or oneOf/anyOf
-        klass = OpenapiClient.const_get(return_type)
+        klass = PostsServiceClient.const_get(return_type)
         if klass.respond_to?(:openapi_one_of) || klass.respond_to?(:openapi_any_of)
           klass.build(data)
         else
